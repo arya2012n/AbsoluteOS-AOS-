@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Absolute OS</string>
+    <string name="cd_search">Search apps and settings</string>
+    <string name="cd_theme_toggle">Toggle light and dark theme</string>
+    <string name="cd_vpn_power">Toggle OpenVPN tunnel</string>
+    <string name="cd_import_ovpn">Import OpenVPN config file</string>
+    <string name="cd_close">Close sheet</string>
+    <string name="cd_back">Go back</string>
+    <string name="cd_clock_toggle">Toggle 12 or 24 hour clock</string>
+    <string name="cd_wallpaper_dark">Dark monochrome shoreline wallpaper</string>
+    <string name="cd_wallpaper_light">Light monochrome shoreline wallpaper</string>
+    <string name="cd_world_map">Dot matrix world map showing active VPN exit node</string>
+    <string name="cd_threat_chart">Seven day blocked threats bar chart</string>
+</resources>

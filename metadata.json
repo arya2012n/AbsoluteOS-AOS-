@@ -1,0 +1,6 @@
+{
+  "name": "Absolute OS",
+  "description": "Minimalist monochrome privacy-first mobile OS launcher featuring a live retro clock, dot-matrix VPN exit map, 7-day threat analytics, OpenVPN .ovpn importer, and firewall hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
